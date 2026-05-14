@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>persec2026_Windows_dev_interview_thanapon.Tests</RootNamespace>
+    <AssemblyName>persec2026_Windows_dev_interview_thanapon.Tests</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\persec2026_Windows_dev_interview_thanapon\persec2026_Windows_dev_interview_thanapon.csproj" />
+  </ItemGroup>
+</Project>
